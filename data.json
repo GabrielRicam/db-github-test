@@ -1,0 +1,12 @@
+[
+    {
+        "wanpis": {
+            "title": "One Piece",
+            "chapter": [1,2,3]
+        },
+        "nartoh": {
+            "title": "Naruto Shippuden",
+            "chapter": [1,2,3.5,4]
+        }
+    }
+]
